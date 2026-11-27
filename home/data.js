@@ -34,7 +34,7 @@ var APP_DATA = {
           "yaw": 0.8290399371377557,
           "pitch": -0.011125850906768875,
           "title": "佛光山",
-          "text": "佛光山入口<div><br></div>"
+          "text": "佛光山入口<div><br><div><br></div></div>"
         }
       ]
     }
